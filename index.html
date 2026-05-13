@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>משחק פוקימון - תקיה 12</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container">
+        <h1>משחק קרב פוקימונים</h1>
+
+        <p class="description">הזן שני פוקימונים לפי שם או מספר, השווה סטטיסטיקות והתחל קרב אוטומטי בסגנון משחק.</p>
+
+        <section class="controls">
+            <div class="input-group">
+                <label for="pokemon1">פוקימון 1</label>
+                <input id="pokemon1" type="text" value="pikachu" placeholder="pikachu או מספר" />
+            </div>
+            <div class="input-group">
+                <label for="pokemon2">פוקימון 2</label>
+                <input id="pokemon2" type="text" value="charizard" placeholder="charizard או מספר" />
+            </div>
+            <div class="buttons">
+                <button id="compareBtn">טען והשווה</button>
+                <button id="battleBtn">התחל קרב</button>
+                <button id="randomBtn">בחר אקראי</button>
+            </div>
+        </section>
+
+        <section id="status" class="status">הכנס שמות פוקימונים ולחץ על טען להשוואה.</section>
+
+        <section class="battle-area">
+            <article class="pokemon-card" id="card1"></article>
+            <article class="pokemon-card" id="card2"></article>
+        </section>
+
+        <section class="results" id="results"></section>
+    </main>
+
+    <script type="module" src="api.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
